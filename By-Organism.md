@@ -1,0 +1,1 @@
+This pipeline allows to run analysis focused on obtaining specific metagenomic results. If you want to analyze a sample to determine only what viruses it contains you can do so using the wrapper scripts.
