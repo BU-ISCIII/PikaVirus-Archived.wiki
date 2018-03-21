@@ -1,4 +1,4 @@
-Before starting the analysis you must create a [configuration file](https://github.com/AndreaRP/METAGENOMICS/blob/config/pikaVirus.config) with the following information and save it as _pikaVirus.config_ inside the directory where you are executing the workflow.     
+Before starting the analysis you must create a [configuration file](https://github.com/BU-ISCIII/PikaVirus/blob/master/pikaVirus.config) with the following information and save it as _pikaVirus.config_ inside the directory where you are executing the workflow.     
 
 ### workingDir="/absolute/path/to/your/chosen/directory/"     
 Full path to the directory where the whole analysis will take place. It is optional and not used in the workflow, but it can make the config file cleaner.        
