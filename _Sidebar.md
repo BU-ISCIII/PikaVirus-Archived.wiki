@@ -26,6 +26,3 @@
       - [[Quality|quality.html]]
       - [[Info|info.html]]
 - [[Directory Structure]]
-
-
- 
